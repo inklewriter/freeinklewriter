@@ -1,1 +1,36 @@
-{}
+en:
+  pundit:
+    story_policy:
+      story_params?: Du har inte åtkomst till den här sidan
+      update_story_params?: Du har inte åtkomst till den här sidan
+      show?: Berättelsen är inte publicerad
+      update?: Det verkar som att berättelsen inte är din
+      destroy?: Det verkar som att berättelsen inte är din
+    nil_class_policy:
+      story_params?: den här sidan finns inte
+      update_story_params?: den här sidan finns inte
+      show?: Den här sidan finns inte
+      update?: Den här sidan finns inte
+      destroy?: Den här sidan finns inte
+  story:
+    zero: ingen berättelse
+    one: 1 berättelse
+    other: '%{count} berättelser'
+  it_is:
+    zero: det är
+    one: det är
+    other: de är
+  activerecord:
+    attributes:
+      license:
+        license_name: Licensnamn
+    errors:
+      models:
+        story_privacy:
+          attributes:
+            user_private:
+              inclusion: sekretessvärdena verkar inte stämma
+        license:
+          attributes:
+            license_name:
+              too_long: licensnamnet får inte överstiga %{count} tecken
